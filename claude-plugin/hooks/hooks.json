@@ -1,0 +1,21 @@
+{
+  "description": "vibFolio: check in with the builder's aide at a natural pause, and offer a pitch at a good moment.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/after-commit.sh\"", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

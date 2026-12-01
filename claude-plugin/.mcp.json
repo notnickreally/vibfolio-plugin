@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "folio": {
+      "type": "http",
+      "url": "${VIBFOLIO_URL:-https://www.vibfolio.com}/api/mcp"
+    }
+  }
+}

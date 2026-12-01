@@ -1,0 +1,58 @@
+/* Paint only with the tokens in tokens.css, so the mod looks like the room it sits in. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: var(--fs-base)/1.5 var(--f-body);
+}
+
+.mod { display: grid; gap: 12px; padding: 16px; }
+
+.mod-head h1 { margin: 0; font: 600 18px/1.3 var(--f-ui); letter-spacing: var(--ls-head); }
+.mod-dim { margin: 2px 0 0; color: var(--dim); }
+
+.card {
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh);
+  padding: 14px 16px;
+}
+.card h2 { margin: 0 0 8px; font: 600 13px/1.3 var(--f-ui); color: var(--ink2); }
+
+.rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.row { display: flex; align-items: baseline; gap: 8px; }
+.row-name { font-weight: 600; }
+.row-figure { margin-left: auto; font: 12px var(--f-mono); color: var(--dim); }
+
+/* A stage pill, in the stage's own colour — the same pill vibFolio draws. */
+.stage {
+  border-radius: var(--r-xs);
+  padding: 2px 7px;
+  font: 700 10px/1.4 var(--f-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.stage[data-stage="idea"] { background: var(--idea-soft); color: var(--idea); }
+.stage[data-stage="building"] { background: var(--bld-soft); color: var(--bld); }
+.stage[data-stage="beta"] { background: var(--live-soft); color: var(--live); }
+.stage[data-stage="live"] { background: var(--live-soft); color: var(--live); }
+.stage[data-stage="shelved"] { background: var(--shelf-soft); color: var(--shelf); }
+
+.button {
+  font: inherit;
+  border: 0;
+  border-radius: var(--r-btn);
+  padding: 6px 14px;
+  background: var(--accent);
+  color: var(--accent-on);
+  cursor: pointer;
+}
+.button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: transform 120ms ease-out; }
+  .button:active { transform: scale(0.97); }
+}

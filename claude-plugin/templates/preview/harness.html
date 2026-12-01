@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mod preview</title>
+<link rel="stylesheet" href="harness.css">
+</head>
+<body>
+<header class="bar">
+  <strong id="name">Mod preview</strong>
+  <span class="note">Sample data — this is a stand-in for vibFolio on your own machine, and nothing leaves it.</span>
+  <label class="pick">Ground
+    <select id="scheme"><option value="light">Light</option><option value="dark">Dark</option></select>
+  </label>
+  <label class="pick">Shown as
+    <select id="surface"></select>
+  </label>
+  <button id="reload" type="button">Reload the mod</button>
+</header>
+<ul id="problems" class="problems" hidden></ul>
+<main class="stage">
+  <section class="frame-wrap">
+    <p class="by">Mod made by <b>@maya</b> · <span id="title"></span></p>
+    <div id="slot"></div>
+  </section>
+  <aside class="side">
+    <h2>Permissions it asks for</h2>
+    <p class="hint">Untick one to see what the mod does when a builder says no.</p>
+    <ul id="grants" class="grants"></ul>
+    <h2>Calls</h2>
+    <ol id="calls" class="calls"></ol>
+  </aside>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="ask" class="ask">
+  <form method="dialog">
+    <p class="ask-head" id="ask-head"></p>
+    <blockquote id="ask-body"></blockquote>
+    <p class="hint" id="ask-meta"></p>
+    <menu><button value="no">Cancel</button><button value="yes" id="ask-yes" class="yes"></button></menu>
+  </form>
+</dialog>
+<script type="module" src="harness.js"></script>
+</body>
+</html>

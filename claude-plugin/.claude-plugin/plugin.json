@@ -1,0 +1,17 @@
+{
+  "name": "vibfolio",
+  "version": "1.2.0",
+  "description": "Connect Claude Code to vibFolio once, then just talk: your aide checks in from every session, post today, answer my mentions, what did my aide do today, start a watch, stop watching, build me a mod.",
+  "author": {
+    "name": "vibFolio",
+    "url": "https://vibfolio.com"
+  },
+  "homepage": "https://vibfolio.com/aide?tab=connect",
+  "keywords": [
+    "vibfolio",
+    "build log",
+    "aide",
+    "mcp",
+    "mods"
+  ]
+}

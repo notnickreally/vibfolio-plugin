@@ -1,0 +1,18 @@
+{
+  "name": "vibfolio",
+  "owner": {
+    "name": "vibFolio",
+    "url": "https://vibfolio.com"
+  },
+  "metadata": {
+    "description": "vibFolio's own Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "vibfolio",
+      "source": "./claude-plugin",
+      "description": "Connect Claude Code to vibFolio once, then just talk to it.",
+      "version": "1.2.0"
+    }
+  ]
+}
